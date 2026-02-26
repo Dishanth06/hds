@@ -1,0 +1,1 @@
+** First build the project using "npm run build". if it runs without any errors then deploy it'll work
