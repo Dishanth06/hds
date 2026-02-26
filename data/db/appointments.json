@@ -1,0 +1,28 @@
+[
+  {
+    "patientId": "p1",
+    "patientName": "John Doe",
+    "doctorId": "d1",
+    "doctorName": "Dr. Smith",
+    "date": "2026-02-26",
+    "time": "10:00 AM",
+    "status": "Scheduled",
+    "type": "General Checkup",
+    "notes": "Regular checkup",
+    "_id": "1772094508609",
+    "createdAt": "2026-02-26T08:28:28.609Z"
+  },
+  {
+    "patientId": "p2",
+    "patientName": "Alice Johnson",
+    "doctorId": "d1",
+    "doctorName": "Dr. Smith",
+    "date": "2026-02-27",
+    "time": "11:00 AM",
+    "status": "Requested",
+    "type": "Consultation",
+    "notes": "Headache",
+    "_id": "1772094508610",
+    "createdAt": "2026-02-26T08:28:28.610Z"
+  }
+]
